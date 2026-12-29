@@ -2,7 +2,7 @@
   <img src="./tile/assets/icon.svg" width="116" alt="PS5 14.xx JB Icon" />
 </p>
 
-<h1 align="center">PS5 14.xx Host</h1>
+<h1 align="center">TahaLoaderFive fork of Edigax</h1>
 <p align="center">
   AutoStart WebKit &amp; kernel exploit host and standalone offline <b>PS5 14.xx WebKit AutoLoader</b> for <b>PS5 14.00 &ndash; 14.42</b>.<br>
   Created by <b><a href="https://github.com/Edigax">Edigax</a></b> &mdash; synced directly with upstream <b><a href="https://github.com/BreadJS/elnino">BreadJS/elnino</a></b>, <b><a href="https://github.com/eymenhuda/elnino-autoloader">eymenhuda/elnino-autoloader</a></b> &amp; <b><a href="https://github.com/Fenix46/kstuff-ng-14.xx">Fenix46/kstuff-ng-14.xx</a></b>.
