@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+<<<<<<< HEAD
     <main class="page">
       <header class="intro">
         <div class="brand-row">
@@ -26,6 +27,11 @@
           </aside>
         </div>
       </header>
+=======
+    <div id="hud">
+      <div id="hud-fw">فریمور --</div>
+    </div>
+>>>>>>> c5244cd69a628c11aad3eabf732ff2ae5e63fed2
 
       <section class="console" aria-label="Jailbreak logs">
         <div class="console-header">
@@ -41,6 +47,7 @@
         <div class="console-footer"><span>خروجی کنسول</span><span id="log-count">بوت استرپ نیتیو</span></div>
       </section>
 
+<<<<<<< HEAD
       <p id="success-banner" class="success-banner" role="status" hidden></p>
 
       <p id="restart-banner" class="restart-banner" role="alert" hidden>
@@ -51,6 +58,23 @@
     <!-- Native bootstrap: load the modular src/ chain entry. src/main.js loads
          src/core.js (the logger that writes to #console above) and the rest of the
          chain, then runs fontranges_main(). All on-screen output goes through #console. -->
+=======
+      <div id="progressContainer" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-state="running">
+        <div id="progressBar"></div>
+        <div id="progressLabel">در حال شروع اکسپلوییت وبکیت...</div>
+      </div>
+
+      <p id="restart-banner" hidden>
+        مشکلی پیش آمد — کنسول PS5 خود را مجدداً راه‌اندازی کنید و برای تلاش دوباره، این صفحه را بارگذاری مجدد کنید.
+      </p>
+    </main>
+
+    <div id="footer">
+      <div id="buildInfo">TahaLoaderFive 14.xx by tahaemamix  &bull; AminXD&amp; DigiLandSari</div>
+      <div id="sourceInfo"><a id="sourceLink" href="https://github.com/tahaemamix/">@tahaemamix on github</a></div>
+    </div>
+
+>>>>>>> c5244cd69a628c11aad3eabf732ff2ae5e63fed2
     <script>
       (function () {
         // Offline autoloader: load src/main.js from the AppCache-cached page.
