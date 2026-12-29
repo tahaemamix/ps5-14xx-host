@@ -8,7 +8,7 @@ dist/
 build/
 release_notes.md
 sha256sums.txt
-TahaLoader5-webkit-autoloader-v*.elf
-TahaLoader5-host-v*.py
-TahaLoader5-host-v*.exe
-TahaLoader5-host-v*.spec
+ps5-14xx-webkit-autoloader-v*.elf
+ps5-14xx-host-v*.py
+ps5-14xx-host-v*.exe
+ps5-14xx-host-v*.spec
